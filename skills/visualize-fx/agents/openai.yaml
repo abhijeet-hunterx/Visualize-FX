@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visualize F/X"
+  short_description: "Plan and produce Blender stories and explainers"
+  default_prompt: "Use $visualize-fx to develop my Blender Short from script to final render."
