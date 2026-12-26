@@ -266,6 +266,8 @@ Apply references/cinematic.md throughout stages 4–8, including physical contac
 
 ## 10. STAGE 5: OBJECT ANIMATION
 
+For rotating assemblies, flexible feeds and transitions from optical close-ups to physical motion, apply the [projector checks](projector.md). Test the release into the wide shot before polishing the camera.
+
 - Time every action to the exact word it shows. Nothing appears before it is mentioned unless the plan says so.
 - Physically believable: right direction, right axis, no floating, no passing through other parts.
 - Smooth Bezier movement. A little overshoot only on light things, none on heavy machinery.

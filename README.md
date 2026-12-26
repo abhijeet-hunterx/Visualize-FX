@@ -24,6 +24,8 @@ The [discovery guide](skills/visualize-fx/references/discovery.md) covers progre
 
 ## First project
 
+For moving mechanisms, see the [film projector example](skills/visualize-fx/references/projector.md). It covers a continuous workbench shot, a threaded film path, a running projection and a pencil loop. The optional [Blender motion check](skills/visualize-fx/scripts/check_coupling.py) detects relative drift between rigidly attached parts.
+
     $visualize-fx Plan a 30-second vertical Blender explainer about how
     a bicycle freewheel works. Use the supplied garage template.
     Start with narration and a shot list. Wait for my approval before editing.
