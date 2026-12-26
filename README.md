@@ -6,9 +6,9 @@ A Codex skill for making vertical Blender stories and mechanism explainers. Star
 
 Open this repository on GitHub. Press **Y** on the skill directory page for a link pinned to a revision, or copy the normal URL for the latest version. The [skill directory](skills/visualize-fx) contains SKILL.md, assets, instructions and scripts. Review them before installing.
 
-In Codex, use this request, replacing the bracketed text with the URL of the skill directory.
+Paste this request into Codex to install the latest version.
 
-    $skill-installer Install the skill from [GitHub URL ending in /skills/visualize-fx]
+    $skill-installer Install the skill from https://github.com/abhijeet-hunterx/Visualize-FX/tree/main/skills/visualize-fx
 
 Start a new Codex session and try the example below. If the skill is missing, restart Codex and check the manual installation path.
 
@@ -17,6 +17,10 @@ Start a new Codex session and try the example below. If the skill is missing, re
 1. Choose **Code → Download ZIP** on GitHub and extract it.
 2. Copy the complete `skills/visualize-fx` folder into your Codex skills directory. Use `$CODEX_HOME/skills` when configured. The default is `%USERPROFILE%\.codex\skills` on Windows or `~/.codex/skills` on macOS and Linux.
 3. Verify that the path ends in `skills/visualize-fx/SKILL.md`. Keep agents, assets, references and scripts alongside that file. Back up any existing local edits before replacing a previous installation.
+
+## Story and animation choices
+
+The [discovery guide](skills/visualize-fx/references/discovery.md) covers progressive invention, surprising design choices, behind-the-scenes reveals and historical reconstruction. The [direction guide](skills/visualize-fx/references/direction.md) covers physical transitions and loop review.
 
 ## First project
 

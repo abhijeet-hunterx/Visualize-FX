@@ -31,3 +31,13 @@ Record the word or silence, current point of interest, viewer's question, new vi
 - For a cutaway, orient outside first, keep a common landmark, expose only the relevant layer, clearly distinguish the cut face, then restore context. Trace a moving path when explaining connections. For internal processes, use a clean diagram or translucent shell. Convey sensitive events through objects, shadow or aftermath. No graphic injury.
 - Compare Logical and Illogical pairs for material response, fluid direction, contact, environment and time of day. Errors Example1–6 prompt separate passes for floating feet, holes, stray keyframes, intersections and sliding. Compare frames before, at and after each repair. Recheck all dependent labels, timing and framing.
 - At every transition log outgoing and incoming frame, target, direction, state, light and any exception. View at normal speed and scrub the join. Separate automated measurements from visual judgments. Screen-coordinate continuity cannot prove comprehension.
+
+## Make the camera answer a question
+
+Plan the destination before choosing the move. Push in to expose contact, pull back to reveal a constraint, orbit to separate overlapping paths, track a carrier of force or material, look down to compare alignment, or lock off to compare outcomes. Hold a shared landmark when moving across scales. If the movement reveals nothing, hold the frame. A delayed wide reveal can deliver a joke, but keep evidence needed to understand the mechanism visible.
+
+For each transition account for the fixed set, departing props, destination, new action and where the eye lands. Prefer one evolving experiment when multiple demonstrations use the same material. Park, drain, lift, slide or disassemble with visible support and momentum. Check clearance over rims and through openings. Avoid survival by shrinking props or switching visibility in an exposed frame. A motivated cut is fine when the chosen film language allows it.
+
+For continuous travel, sketch the whole route before modelling. If two sites cannot connect, extend the set or reroute around a landmark. Keep a moving subject visible instead of diving into empty space. Check terrain, reflections, foliage and overlays from intermediate views. A valley floor can cover a waterfall and a single tree can hide a valve.
+
+For a requested seamless loop, play the entire final move through the opening twice at normal speed with audio. Compare velocity, direction, focal length, exposure, subject pose, flow height and ripple phase. Check the approach separately from the join. Matching endpoints cannot detect a disorienting dive or water reset. Use cinematic.md for effect resets.

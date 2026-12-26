@@ -28,3 +28,11 @@ Use these techniques only when they serve the narration. Keep the viewer oriente
 - **Loops.** Compare outgoing and incoming frames plus several frames on either side. Reset parent and child visibility, particles, exposure, focus, debris, captions and audio under the transition. Check for duplicated holds, lingering emissions, clipped syllables and clicks over two cycles.
 
 For simulations, verify the cache covers the edit and reopens on the target machine. Keep a deterministic seed for procedural effects. Record illustrative choices, real simulations and remaining limitations separately.
+
+## Choose the look and the water treatment
+
+- For illustrated assemblies use simplified surfaces, clearly separated moving parts and a recurring human-scale test. For a studio product use a quiet background, shaped specular highlights and macro views. For a physical workshop use familiar materials and hands or tools that actually contact them. For outdoor scale use terrain, familiar buildings, daylight and connected waterways. For a dramatic miniature reveal use windows first, staggered overhead flickers and a low approach that rises above infrastructure. Keep one coherent language within each set.
+- River. Separate upstream, work pool and downstream levels. Keep the bypass flowing as the central pool drains. Show leakage before overtopping. Move foam over shaped spill sheets, add local spray and let only the loose material wash away. Check the gate, intake and outflow states together.
+- Tank. Drive surface, meniscus, glints and all visible side faces from the same level. Match hull support to buoyancy as the level changes. Test sand contact through the glass. Compare a warm key and cool rim with the lights off individually to spot distracting reflections.
+- Enclosed coolant. Preserve one section and a fixed water boundary reference while showing displacement, bubble growth and feedback. Establish penetrations through the heavy cover before showing damaged connections. Stage distinct events separately and label time expansion where necessary.
+- When extending polish across the film, sample an establishing view, a moving contact, glass or water and the costliest effects shot. Preserve the approved edit. Check the final composite at phone size before increasing microdetail.

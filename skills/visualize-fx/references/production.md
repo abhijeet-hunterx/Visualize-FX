@@ -99,7 +99,7 @@ Default to AgX with blur and depth of field off. Keep existing approved optics. 
 ## 3. THE GARAGE TEMPLATE
 
 File: `Explainer_Garage_Template.blend`
-Use the portable master at assets/Explainer_Garage_Template.blend inside this skill folder. Copy it into the new project before running any helpers. The four embedded Python texts also have readable copies in scripts/.
+Use a user-selected local master when available. Otherwise use the portable master at assets/Explainer_Garage_Template.blend inside this skill folder. Copy it into the new project before running any helpers. The bundled master’s four embedded Python texts also have readable copies in scripts/.
 
 Use this template for new garage explainers. Follow the approved location for stories and custom sets.
 
@@ -137,7 +137,7 @@ If something from the room gets in the way, move or hide it in the project file,
 
 ## 4. HOUSE STYLE
 
-**Look:** illustrated with stylized realism. Clean models, soft bevels, real materials with light wear. No ink outlines. Not everything shiny.
+**Default look** — Clean stylized realism, soft bevels, distinct materials and light wear. Choose a different look from cinematic.md when the brief calls for it. The approved style overrides the garage defaults below.
 
 **Brightness:** keep shots bright, with good contrast and rich color, also in evening scenes. I found an earlier evening version too dim. Shadows must stay readable.
 
@@ -158,9 +158,9 @@ If something from the room gets in the way, move or hide it in the project file,
 
 **Storytelling choices I like**
 - One continuous camera. When the place must change, transform it in front of the viewer (walls swapping, things folding or closing in) instead of cutting.
-- Show big comparisons as small tabletop models, not at real scale.
+- Prefer tabletop comparisons for a workshop. Choose full scale when geography, environmental context or a continuous route carries the explanation.
 - Pictures and photos in color, not black and white.
-- Hold the last shot about one second after the voice ends.
+- For conventional endings allow about a second after the voice. Preserve the planned seam for loops.
 
 **Series consistency:** same room, colors, fonts, labels and camera feel from video to video. Reuse approved assets. Do not redesign without a reason.
 
@@ -227,9 +227,9 @@ Then add:
 **Do not** make polished panels, a web page, or rendered storyboard images. Simple stick-style sketches only if I ask, or if one idea cannot be explained in words.
 
 **Planning rules**
-- Something meaningful happens about every half second. Calm moments are allowed.
+- Use the half-second diagnostic in direction.md during active passages. Allow time to interpret the result.
 - The main idea should be clear with the sound off.
-- Plan the camera path here, because it decides what needs detail.
+- Plan the camera path here. In the existing table include the visible proof, cue word and prop handoff. Reserve space for exits and the entire closing move before building.
 - Prefer simple ideas that explain well over complicated ones.
 - Effort: light, medium, heavy. Mark what is essential and what is only nice to have.
 
@@ -349,6 +349,8 @@ Check, then show me the findings and wait.
 - **Look:** brightness, contrast, true colors, readable shadows
 - **Text:** spelling, size, nothing covered
 - **File:** missing files, unused objects, names, saved state
+
+Check subtitles and technical labels independently. Test the full transition and the ending as described in direction.md. Report whether the evidence is file inspection, sampled stills, motion checks, a complete synchronized preview or a verified export.
 
 Measure every frame for black frames and jumps in brightness or movement. Look closely at the first 30 seconds.
 

@@ -22,18 +22,17 @@ Use the shared review choices after each stage. Apply the production standards w
 10. **Render and verify.** Follow the shared test, estimate, approval, resumable frames, encode and verification sequence. Preserve the ending pause in the audio mix and final file.
 
 ## Worked storyboard  •  Chernobyl
-A direction study for the existing draft, pending factual review and recorded timings. Keep the narration quiet. No invented reaction or specific operator identity. The control is the recurring object. The ending belongs to the city.
 
-| Narration cue | Image and movement | What carries attention forward |
-|---|---|---|
-| “pressed a button” | Begin close enough to see a hand and the surrounding console. Ease toward contact. | Lock the control in the upper middle. Keep the exact hand position for the return. |
-| “Within seconds” | A brief distant consequence, then return to the same control on “shut it down”. | Match the bright area across the cut. No blank flash or implication of intent. |
-| “A few hours earlier” | Clearly identify earlier time. Widen over a shoulder to orient the room. | A circular dial leads to a schematic turbine. Preserve direction of rotation. |
-| “cooling pumps” | Track the connection from spinning equipment to the pump. | Only the active connection brightens. Let it fade before shifting to the power reading. |
-| “power dropped” | Hold a restrained view of a changing indicator. Establish the rod layout before movement. | Keep the instrument legible without invented numerical values. |
-| Return to the button | Repeat the original framing and finish the same action once. | A time cue makes this a replay. Match downward movement into a diagram. |
-| Design explanation | Keep a fixed section, show the normal expectation, then the local difference under these conditions. | Reveal one region at a time. Check the sequence against technical sources before animating. |
-| “Pressure” | Compress the rhythm and widen to a distant exterior. | Let the sound fall away if the approved mix allows it. Avoid a spectacle of injury. |
-| “Pripyat” | Drift back toward quiet apartment windows. Use a matched move if real geography prevents a single shot. | Hold after the last words. No forced restart, label or dramatic flourish. |
+A study in reveal order. Confirm historical claims independently and use the approved recording for timing. Keep the time of the event separate from the time the audience learns about it.
 
-Test the edit by asking whether a silent viewer can distinguish the earlier test, the single repeated press and the later consequence. If it looks like two presses, begin the return just before the original contact and match exactly across it.
+| Beat | Image and handoff |
+|---|---|
+| Date and time | Begin with lit windows in a dark studio. Stagger the overhead lights. Rise between towers until the miniature is readable. |
+| Opening consequence | Cue the breach to the spoken verb. Move from roof failure to the plume and a clearly symbolic contamination overlay. Foreground debris leads to the shutdown button. |
+| A few hours earlier | Orient the time shift. Establish the power drop and withdrawals before the test. Trace turbine slowdown to pump behaviour and changing coolant conditions. |
+| Shutdown | Show the press once at its narrated time. Follow the downward motion into the section. Distinguish the intended shutdown from the actual initial response. Leave the operator’s motive open unless established. |
+| Local change | Keep the absorber, graphite and water in one view. Show the local displacement and changed absorption before accelerating the heat and steam cycle. |
+| Pressure and failure | Trace the rupture into the cavity. Show the connections before the shield moves. Separate the interior event from the later exterior blast. Distinguish illustrative reconstruction from evidence. |
+| Return | Give the exposed core a readable hold. Return through darkness to the opening composition if looping. Check that the two angles on the disaster read as a replay of the same event sequence. |
+
+For a hidden-process story, replace the rewind with a progressive reveal of the setup. Use the original viewpoint again after showing how the effect was achieved.

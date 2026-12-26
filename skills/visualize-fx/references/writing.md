@@ -1,5 +1,9 @@
 # From topic to recorded narration
 
+Choose a structure from [discovery and proof](discovery.md) before drafting. For a single surprising feature, try a compact 20–45 second experiment. Give a connected system enough room to establish each cause. Respect the requested duration. In the reference set, approximate English narration ranged from 169 to 231 words per minute. Try 180–205 for an initial conversational estimate only if appropriate. Estimate seconds as words × 60 / WPM plus deliberate silent holds. Slow down for unfamiliar terms, consequential moments and comparisons. Trim redundant beats before speeding up delivery. Reference timings are observations with no retention data.
+
+Check subtitle and word files for misheard names, numbers, code switching and technical terms against the recording. Preserve the original audio and distinguish transcript corrections from script revisions. Use short phrases that leave the viewer time to see the evidence. For a locked recording, adjust staging and camera holds to its actual pauses.
+
 Default to English, fully animated vertical Shorts, 45 seconds to two minutes after editing. Respect shorter briefs. Use natural Indian Hinglish when requested. Offer topic ideas as visual questions, then choose the route. For a new script ask once for Step-by-step or Direct if unclear. A chosen mode, approved script or continuation skips that question.
 
 - Step-by-step. Research first. Offer two or three approaches with an actual opening line, progression and payoff or choose if delegated. Recommend one. Let the user select or rewrite the hook. Agree on a short outline and ending, draft in sections, then assemble for approval.
